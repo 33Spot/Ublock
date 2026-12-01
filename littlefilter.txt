@@ -1323,6 +1323,7 @@ www.wco.tv##.columns.fourteen > div > div > div > [href^="https://www.wcopremium
 
 ! 23 lis 2026 https://www.porntrex.com
 www.porntrex.com###overlay
+||ajax.googleapis.com/ajax/libs/jquery/$script,domain=www.porntrex.com
 
 ! 29 lis 2026 https://pl.eporner.com
 pl.eporner.com###ageverify-cover
