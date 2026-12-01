@@ -1318,6 +1318,7 @@ tvn24.pl##[class*="ut-playnuvi"]
 tvn24.pl##.paywall
 tvn24.pl##[class*="paywall"]
 
+www.vrxxx.com##.item-rating-container
 
 watchtvs.live###pushport-gate-overlay
 www.xvideos.com###ceu97a4mxqe0mz4
