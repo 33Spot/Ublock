@@ -1204,6 +1204,18 @@ porntrex.com##+js(popads-dummy.js)
 ||clickadu.com^$media,domain=porntrex.com
 
 
+||go.gsrv.dev^
+||go.gsrv.dev^$popup
+||adsmediabox.com^
+||onclckmn.com^
+||acquaintjokinglyscoring.com^
+||acquaintjokinglyscoring.com^$popup
+porntrex.com##+js(acis, jQuery, SNSPAdManager)
+porntrex.com##+js(acis, $, SNSPAdManager)
+porntrex.com##+js(set, __ads, true)
+porntrex.com##+js(nowoif, go\.gsrv\.dev|acquaintjokinglyscoring\.com)
+
+
 animalzooporn.net###rvt-inline-0
 
 ! 14 lip 2026 https://pl.pinterest.com
