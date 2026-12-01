@@ -1316,3 +1316,19 @@ spankbang.com##.text-center.gap-4.items-center.flex-col.w-full.flex
 ||embed.wcostream.com/assets/ads/advertisement.js$script,domain=embed.wcostream.com
 ||maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js$script,domain=embed.wcostream.com
 ||embed.wcostream.com/inc/video-js/video.min.js$script,domain=embed.wcostream.com
+
+
+! 22 lis 2026 https://www.wco.tv
+www.wco.tv##.columns.fourteen > div > div > div > [href^="https://www.wcopremium.tv/wp-login.php"]
+
+! 23 lis 2026 https://www.porntrex.com
+www.porntrex.com###overlay
+
+! 29 lis 2026 https://pl.eporner.com
+pl.eporner.com###ageverify-cover
+pl.eporner.com###ageverify
+||pl.eporner.com/xhr/modal_ageVerif/$xhr,domain=pl.eporner.com
+
+! 1 gru 2026 https://noodlemagazine.com
+||noodlemagazine.com/static/locales/en.*.json$xhr,1p
+
