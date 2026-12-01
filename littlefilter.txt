@@ -1329,6 +1329,7 @@ www.porntrex.com###overlay
 pl.eporner.com###ageverify-cover
 pl.eporner.com###ageverify
 ||pl.eporner.com/xhr/modal_ageVerif/$xhr,domain=pl.eporner.com
+||www.eporner.com/xhr/modal_ageVerif/$xhr,domain=www.eporner.com
 
 ! 1 gru 2026 https://noodlemagazine.com
 ||noodlemagazine.com/static/locales/en.*.json$xhr,1p
